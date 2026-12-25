@@ -64,7 +64,7 @@ faker==20.1.0
 # CORS is handled by FastAPI's built-in CORSMiddleware
 
 # Rate limiting
-slowapi==0.1.9
+slowapi==0.1.10
 
 # Background tasks
 celery==5.3.4  # Alternative to ARQ if needed
