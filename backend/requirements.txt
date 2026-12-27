@@ -55,7 +55,7 @@ praw==7.7.1  # Reddit API
 newsapi-python==0.2.7
 
 # Development and testing
-pytest==7.4.3
+pytest==7.4.4
 pytest-asyncio==0.21.1
 httpx>=0.28.1
 faker==20.1.0
