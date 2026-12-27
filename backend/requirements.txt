@@ -41,7 +41,7 @@ cloudflare==2.11.1
 # Monitoring and logging
 structlog==23.2.0
 sentry-sdk[fastapi]==1.38.0
-psutil==5.9.6
+psutil==5.9.8
 
 # Data validation and parsing
 email-validator==2.1.0
