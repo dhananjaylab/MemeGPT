@@ -11,7 +11,7 @@ psycopg2-binary==2.9.13
 
 # Redis and job queue
 redis==5.0.1
-arq==0.25.0
+arq==0.28.0
 
 # AI and image processing
 anthropic>=0.28.0
