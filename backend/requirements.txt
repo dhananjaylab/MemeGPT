@@ -44,7 +44,7 @@ sentry-sdk[fastapi]==1.38.0
 psutil==5.9.8
 
 # Data validation and parsing
-email-validator==2.1.0
+email-validator==2.4.0
 python-dateutil==2.8.2
 
 # Stripe for payments
