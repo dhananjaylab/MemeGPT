@@ -22,7 +22,7 @@ requests==2.31.0
 
 # Authentication and security
 python-jose[cryptography]==3.3.0
-passlib[bcrypt]==1.7.4
+passlib[bcrypt]==1.9.6
 python-multipart==0.0.37
 
 # Environment and configuration
