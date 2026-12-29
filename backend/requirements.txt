@@ -6,7 +6,7 @@ gunicorn>=22.0.0
 # Database
 sqlalchemy==2.0.23
 alembic==1.20.1
-asyncpg==0.29.0
+asyncpg==0.32.0
 psycopg2-binary==2.9.13
 
 # Redis and job queue
