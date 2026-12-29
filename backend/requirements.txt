@@ -67,7 +67,7 @@ faker==20.1.0
 slowapi==0.1.10
 
 # Background tasks
-celery==5.3.4  # Alternative to ARQ if needed
+celery==5.7.0  # Alternative to ARQ if needed
 
 # Utilities
 python-slugify==8.0.4
