@@ -10,7 +10,7 @@ asyncpg==0.32.0
 psycopg2-binary==2.9.13
 
 # Redis and job queue
-redis==5.0.1
+redis==5.3.1
 arq==0.28.0
 
 # AI and image processing
