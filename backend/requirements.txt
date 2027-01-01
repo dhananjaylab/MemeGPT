@@ -48,7 +48,7 @@ email-validator==2.4.0
 python-dateutil==2.9.0.post0
 
 # Stripe for payments
-stripe==7.8.0
+stripe==7.14.1
 
 # News and social APIs
 praw==7.8.2  # Reddit API
