@@ -40,7 +40,7 @@ boto3==1.45.11
 
 # Monitoring and logging
 structlog==23.2.0
-sentry-sdk[fastapi]==1.38.0
+sentry-sdk[fastapi]==1.45.1
 psutil==5.9.8
 
 # Data validation and parsing
