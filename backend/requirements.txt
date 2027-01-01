@@ -39,7 +39,7 @@ cloudflare==2.20.0
 boto3==1.45.11
 
 # Monitoring and logging
-structlog==23.2.0
+structlog==23.3.0
 sentry-sdk[fastapi]==1.45.1
 psutil==5.9.8
 
