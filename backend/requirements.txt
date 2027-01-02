@@ -41,7 +41,7 @@ boto3==1.45.11
 # Monitoring and logging
 structlog==23.3.0
 sentry-sdk[fastapi]==1.45.1
-psutil==5.9.8
+psutil==7.2.2
 
 # Data validation and parsing
 email-validator==2.4.0
