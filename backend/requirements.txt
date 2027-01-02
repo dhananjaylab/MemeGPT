@@ -70,7 +70,7 @@ slowapi==0.1.10
 celery==5.7.0  # Alternative to ARQ if needed
 
 # Utilities
-python-slugify==8.0.4
+python-slugify==10.0.1
 pytz==2023.4
 
 aiosqlite==0.22.1
