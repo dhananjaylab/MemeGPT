@@ -71,6 +71,6 @@ celery==5.7.0  # Alternative to ARQ if needed
 
 # Utilities
 python-slugify==8.0.4
-pytz==2023.4
+pytz==2026.6
 
 aiosqlite==0.22.1
