@@ -45,7 +45,7 @@ psutil==5.9.8
 
 # Data validation and parsing
 email-validator==2.4.0
-python-dateutil==2.9.0.post0
+python-dateutil==4.0.0
 
 # Stripe for payments
 stripe==7.14.1
