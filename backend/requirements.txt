@@ -51,7 +51,7 @@ python-dateutil==2.9.0.post0
 stripe==7.14.1
 
 # News and social APIs
-praw==7.8.2  # Reddit API
+praw==8.0.3  # Reddit API
 newsapi-python==0.2.7
 
 # Development and testing
